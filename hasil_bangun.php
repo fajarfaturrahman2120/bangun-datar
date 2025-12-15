@@ -13,7 +13,10 @@ if (isset($_GET['bangun_datar'])) {
     } elseif ($pilihan === "Lingkaran") {        
         header("Location: lingkaran.php");
         exit();       
-    } else {
+    } elseif ($pilihan === "layang layang") {        
+        header("Location: layang_layang.php");
+        exit(); 
+    }else {
         
         echo "<h3>Silakan pilih salah satu bangun datar!</h3>";
     }    

@@ -68,7 +68,7 @@
         <option value="Persegi">Persegi</option>
         <option value="Lingkaran">Lingkaran</option>
         <option value="Persegi Panjang">Persegi Panjang</option>
-        <option value="Jajar Genjang">Jajar genjang</option>           
+        <option value="layang layang">Layang Layang</option>           
     </select>
     <button type="Submit">Submit</button>
     </form>
